@@ -460,11 +460,6 @@ PRODUCT_PACKAGES += \
     agates5khm2_mipi_raw_IdxMgr \
     agates5khm2_mipi_raw_tuning \
     com.fingerprints.extension@3.0 \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
     libGLES_mali \
     android.hardware.camera.provider@2.6-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
